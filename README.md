@@ -31,14 +31,6 @@ I'm a Python developer focused on building Telegram bots and backend automation 
 - Docker
 - Nginx
 
----
-
-## 📊 GitHub Stats
-
-![Metrics](https://metrics.lecoq.io/ruslan-isaev?template=classic&config.timezone=Europe%2FMoscow)
-
----
-
 ## 📫 Contact
 
 - Telegram: @logfour
