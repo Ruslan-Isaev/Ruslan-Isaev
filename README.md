@@ -33,6 +33,6 @@ I'm a Python developer focused on building Telegram bots and backend automation 
 
 ## 📫 Contact
 
-- Telegram: @logfour
+- Telegram: @ruiscode
 - Email: ruskakolbasa@xmail.ru
 - Website: https://ruisvip.ru
