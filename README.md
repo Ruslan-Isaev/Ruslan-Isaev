@@ -34,5 +34,5 @@ I'm a Python developer focused on building Telegram bots and backend automation 
 ## 📫 Contact
 
 - Telegram: @ruiscode
-- Email: ruskakolbasa@xmail.ru
-- Website: https://ruisvip.ru
+- Email: inbox@ruiscode.ru
+- Website: https://ruiscode.ru
